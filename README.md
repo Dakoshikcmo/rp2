@@ -1,2 +1,2 @@
-# rp2
-rp nissmp
+# rp
+textur pack for oksmp by dakosh_
